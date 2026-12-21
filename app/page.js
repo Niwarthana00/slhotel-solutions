@@ -95,10 +95,60 @@ export default function Home() {
     </section>
 
     <section className="contact-section" id="contact">
-      <div className="container contact-inner reveal"><div className="eyebrow"><span className="eyebrow-line"></span> LET'S CREATE SOMETHING GOOD</div><h2>Your next chapter<br />starts <em>here.</em></h2><p>Ready to give your property the attention it deserves? Let's talk about what's possible.</p><div className="contact-actions"><a className="button button-light" href="https://wa.me/94768027676?text=Hello%20SL%20Hotel%20Solutions%2C%20I%27d%20like%20to%20learn%20more%20about%20your%20services." target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a><a href="mailto:slhotelsolutions@gmail.com" className="contact-email">or send us an email</a></div><div className="contact-decoration" aria-hidden="true">✳</div></div>
+      <div className="container contact-inner reveal">
+        <div className="contact-grid">
+          <div>
+            <div className="eyebrow"><span className="eyebrow-line"></span> LET&apos;S CREATE SOMETHING GOOD</div>
+            <h2>Your next chapter<br />starts <em>here.</em></h2>
+            <p>Ready to give your property the attention it deserves? Let&apos;s talk about what&apos;s possible.</p>
+            <div className="contact-actions">
+              <a className="button button-light" href="https://wa.me/94768027676?text=Hello%20SL%20Hotel%20Solutions%2C%20I%27d%20like%20to%20learn%20more%20about%20your%20services." target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a>
+              <a href="mailto:slhotelsolutions@gmail.com" className="contact-email">or send us an email</a>
+            </div>
+          </div>
+          <div className="contact-details-card">
+            <div className="contact-detail-item">
+              <span className="contact-detail-label">ADDRESS</span>
+              <a href="https://www.google.com/maps/search/?api=1&query=227%2F4D%2C+Morris+Road%2C+Ambalanwaththa%2C+Galle%2C+Sri+Lanka" target="_blank" rel="noopener noreferrer">227/4D, Morris Road, Ambalanwaththa, Galle</a>
+            </div>
+            <div className="contact-detail-item">
+              <span className="contact-detail-label">PHONE &amp; WHATSAPP</span>
+              <a href="tel:+94768027676">076 802 7676</a>
+            </div>
+            <div className="contact-detail-item">
+              <span className="contact-detail-label">EMAIL</span>
+              <a href="mailto:slhotelsolutions@gmail.com">slhotelsolutions@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div className="contact-decoration" aria-hidden="true">✳</div>
+      </div>
+    </section>
+    <section className="location-section section-pad" id="location">
+      <div className="container reveal">
+        <div className="section-heading location-heading">
+          <div>
+            <div className="eyebrow"><span className="eyebrow-line"></span> OUR LOCATION</div>
+            <h2>Find us in <em>Galle.</em></h2>
+          </div>
+          <div className="location-copy">
+            <p>227/4D, Morris Road, Ambalanwaththa, Galle</p>
+            <a className="underlined-link" href="https://www.google.com/maps/search/?api=1&query=227%2F4D%2C+Morris+Road%2C+Ambalanwaththa%2C+Galle%2C+Sri+Lanka" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          </div>
+        </div>
+        <div className="map-frame">
+          <iframe
+            title="SL Hotel Solutions location on Google Maps"
+            src="https://www.google.com/maps?q=227%2F4D%2C%20Morris%20Road%2C%20Ambalanwaththa%2C%20Galle%2C%20Sri%20Lanka&output=embed"
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            allowFullScreen
+          />
+        </div>
+      </div>
     </section>
   </main>
-  <footer className="footer"><div className="container footer-main"><div><a className="brand footer-brand" href="#top"><img className="brand-logo" src="/logo.png" alt="SL Hotel Solutions" /></a><p>Helping remarkable stays get<br />the attention they deserve.</p></div><div className="footer-links"><div><strong>EXPLORE</strong><a href="#about">About us</a><a href="#services">Our services</a><a href="#solutions">Solutions</a><a href="#approach">Our approach</a><a href="#faq">FAQs</a></div><div><strong>GET IN TOUCH</strong><a href="mailto:slhotelsolutions@gmail.com">Email us</a><a href="https://wa.me/94768027676" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.facebook.com/p/SL-Hotel-Solutions-61553480731019/" target="_blank" rel="noopener noreferrer">Facebook</a><span>Sri Lanka</span></div></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} SL Hotel Solutions. All rights reserved.</span><a href="#top">BACK TO TOP</a></div></footer>
+  <footer className="footer"><div className="container footer-main"><div><a className="brand footer-brand" href="#top"><img className="brand-logo" src="/logo.png" alt="SL Hotel Solutions" /></a><p>Helping remarkable stays get<br />the attention they deserve.</p></div><div className="footer-links"><div><strong>EXPLORE</strong><a href="#about">About us</a><a href="#services">Our services</a><a href="#solutions">Solutions</a><a href="#approach">Our approach</a><a href="#faq">FAQs</a><a href="#location">Location</a></div><div><strong>GET IN TOUCH</strong><a href="tel:+94768027676">076 802 7676</a><a href="mailto:slhotelsolutions@gmail.com">slhotelsolutions@gmail.com</a><a href="https://wa.me/94768027676" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.facebook.com/p/SL-Hotel-Solutions-61553480731019/" target="_blank" rel="noopener noreferrer">Facebook</a><span>227/4D, Morris Road, Ambalanwaththa, Galle</span></div></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} SL Hotel Solutions. All rights reserved.</span><a href="#top">BACK TO TOP</a></div></footer>
 
     </>
   );
