@@ -83,6 +83,36 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="gallery-section section-pad" id="gallery">
+      <div className="container">
+        <div className="section-heading reveal">
+          <div>
+            <div className="eyebrow"><span className="eyebrow-line"></span> VISUAL INSPIRATION</div>
+            <h2>Stays crafted to <em>remember.</em></h2>
+          </div>
+          <p>From boutique villas to tropical resorts, great imagery helps every property stand out and inspire bookings.</p>
+        </div>
+        <div className="gallery-grid reveal">
+          <figure className="gallery-card">
+            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=85" alt="Luxury resort suite with serene pool view" loading="lazy" />
+            <figcaption>Resort Escapes</figcaption>
+          </figure>
+          <figure className="gallery-card">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=85" alt="Boutique hotel pool and outdoor lounge" loading="lazy" />
+            <figcaption>Boutique Villas</figcaption>
+          </figure>
+          <figure className="gallery-card">
+            <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1000&q=85" alt="Warmly lit hotel courtyard and architecture" loading="lazy" />
+            <figcaption>Signature Architecture</figcaption>
+          </figure>
+          <figure className="gallery-card">
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1000&q=85" alt="Tropical poolside resort at golden hour" loading="lazy" />
+            <figcaption>Poolside Experiences</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <section className="faq section-pad" id="faq">
       <div className="container faq-grid"><div className="reveal"><div className="eyebrow"><span className="eyebrow-line"></span> GOOD TO KNOW</div><h2>A few things you <em>might be wondering.</em></h2><p className="faq-intro">Every property is different. If you have a question about yours, we&apos;re happy to help.</p><a className="underlined-link" href="#contact">Talk to our team</a></div>
         <div className="faq-list reveal">
@@ -109,6 +139,7 @@ export default function Home() {
           <div className="contact-details-card">
             <div className="contact-detail-item">
               <span className="contact-detail-label">ADDRESS</span>
+              <span className="contact-company">Dewasiri Properties (Pvt) Ltd - PV 00273188</span>
               <a href="https://www.google.com/maps/search/?api=1&query=227%2F4D%2C+Morris+Road%2C+Ambalanwaththa%2C+Galle%2C+Sri+Lanka" target="_blank" rel="noopener noreferrer">227/4D, Morris Road, Ambalanwaththa, Galle</a>
             </div>
             <div className="contact-detail-item">
@@ -132,6 +163,7 @@ export default function Home() {
             <h2>Find us in <em>Galle.</em></h2>
           </div>
           <div className="location-copy">
+            <p className="location-company">Dewasiri Properties (Pvt) Ltd - PV 00273188</p>
             <p>227/4D, Morris Road, Ambalanwaththa, Galle</p>
             <a className="underlined-link" href="https://www.google.com/maps/search/?api=1&query=227%2F4D%2C+Morris+Road%2C+Ambalanwaththa%2C+Galle%2C+Sri+Lanka" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
           </div>
@@ -148,7 +180,7 @@ export default function Home() {
       </div>
     </section>
   </main>
-  <footer className="footer"><div className="container footer-main"><div><a className="brand footer-brand" href="#top"><img className="brand-logo" src="/logo.png" alt="SL Hotel Solutions" /></a><p>Helping remarkable stays get<br />the attention they deserve.</p></div><div className="footer-links"><div><strong>EXPLORE</strong><a href="#about">About us</a><a href="#services">Our services</a><a href="#solutions">Solutions</a><a href="#approach">Our approach</a><a href="#faq">FAQs</a><a href="#location">Location</a></div><div><strong>GET IN TOUCH</strong><a href="tel:+94768027676">076 802 7676</a><a href="mailto:slhotelsolutions@gmail.com">slhotelsolutions@gmail.com</a><a href="https://wa.me/94768027676" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.facebook.com/p/SL-Hotel-Solutions-61553480731019/" target="_blank" rel="noopener noreferrer">Facebook</a><span>227/4D, Morris Road, Ambalanwaththa, Galle</span></div></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} SL Hotel Solutions. All rights reserved.</span><a href="#top">BACK TO TOP</a></div></footer>
+  <footer className="footer"><div className="container footer-main"><div><a className="brand footer-brand" href="#top"><img className="brand-logo" src="/logo.png" alt="SL Hotel Solutions" /></a><p>Helping remarkable stays get<br />the attention they deserve.</p></div><div className="footer-links"><div><strong>EXPLORE</strong><a href="#about">About us</a><a href="#services">Our services</a><a href="#solutions">Solutions</a><a href="#approach">Our approach</a><a href="#gallery">Gallery</a><a href="#faq">FAQs</a><a href="#location">Location</a></div><div><strong>GET IN TOUCH</strong><a href="tel:+94768027676">076 802 7676</a><a href="mailto:slhotelsolutions@gmail.com">slhotelsolutions@gmail.com</a><a href="https://wa.me/94768027676" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.facebook.com/p/SL-Hotel-Solutions-61553480731019/" target="_blank" rel="noopener noreferrer">Facebook</a><span className="footer-company">Dewasiri Properties (Pvt) Ltd - PV 00273188</span><span>227/4D, Morris Road, Ambalanwaththa, Galle</span></div></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} SL Hotel Solutions. All rights reserved.</span><a href="#top">BACK TO TOP</a></div></footer>
 
     </>
   );
