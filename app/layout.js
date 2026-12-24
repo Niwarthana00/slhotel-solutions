@@ -5,9 +5,9 @@ export const metadata = {
   title: 'SL Hotel Solutions | More than a stay',
   description: 'SL Hotel Solutions helps hotels grow their online presence, attract more guests and make every booking count.',
   icons: {
-    icon: '/logo.png',
-    shortcut: '/logo.png',
-    apple: '/logo.png',
+    icon: '/favicon.png?v=2',
+    shortcut: '/favicon.png?v=2',
+    apple: '/favicon.png?v=2',
   },
 };
 
