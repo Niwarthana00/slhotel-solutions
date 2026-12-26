@@ -47,6 +47,29 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="video-section section-pad" id="video">
+      <div className="container reveal">
+        <div className="section-heading video-heading">
+          <div>
+            <div className="eyebrow"><span className="eyebrow-line"></span> WATCH HOW WE HELP</div>
+            <h2>Your property, <em>in motion.</em></h2>
+          </div>
+          <p>Take a quick 30-second look at how we help hotels, villas and resorts grow bookings across online channels.</p>
+        </div>
+        <div className="video-frame">
+          <video
+            src="/sl-hotel-solutions-intro.mp4"
+            controls
+            playsInline
+            preload="metadata"
+            aria-label="SL Hotel Solutions introduction video"
+          >
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
     <section className="services section-pad" id="services">
       <div className="container">
         <div className="section-heading reveal"><div><div className="eyebrow"><span className="eyebrow-line"></span> WHAT WE DO</div><h2>Everything your property<br />needs to <em>shine online.</em></h2></div><p>From online distribution to a beautiful direct booking experience, explore ways to grow your property.</p></div>

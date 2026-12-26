@@ -64,6 +64,27 @@
 .brand-strip i { font-style: normal; color: #fdb024; }
 h2 em { color: #c90062; }
 .services { background: #f6f7fb; }
+.video-section { background: #252831; color: #fff; }
+.video-section .eyebrow { color: #ffc15c; }
+.video-section h2 em { color: #ffbc37; }
+.video-heading > p { color: #d0d3dc; font-size: 16px; line-height: 1.8; max-width: 390px; }
+.video-frame {
+  max-width: 980px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .38);
+  background: #14161c;
+  aspect-ratio: 16 / 9;
+}
+.video-frame video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: #14161c;
+}
 .section-heading > p { font-size: 16px; color: #545d6d; max-width: 340px; }
 .service-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .service-card { min-height: 295px; border: 1px solid #e8eaf0; border-top: 3px solid #4d86df; padding: 28px; }
